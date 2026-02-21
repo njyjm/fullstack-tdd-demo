@@ -1,0 +1,29 @@
+{
+  "name": "fullstack-tdd-demo-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "pytest",
+    "test:watch": "pytest --watch",
+    "test:coverage": "pytest --cov=. --cov-report=html",
+    "lint": "flake8 .",
+    "lint:fix": "flake8 backend/ --select=E9,F63,F7,F82 --show-source --statistics",
+    "format": "black .",
+    "type-check": "mypy backend/",
+    "dev": "uvicorn backend.main:app --reload --port 8000"
+  },
+  "dependencies": {
+    "fastapi": "^0.104.1",
+    "uvicorn[standard]": "^0.24.0",
+    "pydantic": "^2.5.0"
+  },
+  "devDependencies": {
+    "pytest": "^7.4.3",
+    "pytest-asyncio": "^0.21.1",
+    "pytest-cov": "^4.1.0",
+    "pytest-mock": "^3.12.0",
+    "black": "^23.11.0",
+    "mypy": "^1.7.1",
+    "flake8": "^6.1.0",
+    "httpx": "^0.25.2"
+  }
+}

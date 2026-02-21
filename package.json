@@ -1,0 +1,20 @@
+{
+  "name": "fullstack-tdd-demo",
+  "version": "1.0.0",
+  "description": "全栈TDD开发示例项目",
+  "scripts": {
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && pip install -r requirements.txt",
+    "test:all": "npm run test:frontend && npm run test:backend",
+    "test:frontend": "cd frontend && npm test",
+    "test:backend": "cd backend && pytest",
+    "format:all": "npm run format:frontend && npm run format:backend",
+    "format:frontend": "cd frontend && npm run format",
+    "format:backend": "cd backend && npm run format",
+    "lint:all": "npm run lint:frontend && npm run lint:backend",
+    "lint:frontend": "cd frontend && npm run lint",
+    "lint:backend": "cd backend && npm run lint"
+  },
+  "keywords": ["tdd", "fullstack", "react", "fastapi", "testing"],
+  "author": "小明 & 老杨",
+  "license": "MIT"
+}
